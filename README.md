@@ -221,9 +221,9 @@ cross-family-judged (Gemini 3.5 Flash: Gusto faithfulness 1.00 / specificity 0.9
 hallucination; Deel 0.97 / 0.84 / 0%). The Deel golden test passes (surfaces global/EOR
 positioning); BambooHR golden is scaffolded (skip-gated).
 
-**Test suite:** `make eval` — 250 tests green, 2 skipped (BambooHR golden not yet run live
-+ the live follow-up gate which needs `make eval-live`). Real failure modes caught by
-reading outputs are in `evals/failure_log.md`.
+**Test suite:** `make eval` — 264 tests green, 1 skipped (the live follow-up gate, which
+needs `make eval-live`). Real failure modes caught by reading outputs are in
+`evals/failure_log.md`.
 
 **Layer-2 judge:** implemented and run (`make eval-judge`, OpenAI or Gemini) —
 `outputs/{slug}_judge.json` exists for both shipped competitors.
